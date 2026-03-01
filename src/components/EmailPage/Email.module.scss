@@ -1,0 +1,23 @@
+@import '/src/styles/variables.scss';
+
+.email {
+  border-radius: 20px;
+  background-color: $icy-blue;
+  width: 30vw;
+  height: 20vh;
+  justify-content: space-between;
+  align-items: center;
+
+  display: flex;
+  column-gap: 20px;
+
+  &__title {
+    font-size: 30px;
+  }
+
+  &__icon {
+    aspect-ratio: 1 / 1;
+    height: 50%;
+    width: 50%;
+  }
+}

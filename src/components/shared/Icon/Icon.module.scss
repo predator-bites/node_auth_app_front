@@ -1,0 +1,19 @@
+.icon {
+  transition: all 200ms;
+  position: relative;
+  width: 16px;
+  height: 16px;
+
+  &--favorited > * {
+    fill: red;
+    color: red;
+  }
+
+  &--rotated {
+    rotate: 90deg;
+  }
+}
+
+.button:hover > * {
+  scale: 1.2;
+}

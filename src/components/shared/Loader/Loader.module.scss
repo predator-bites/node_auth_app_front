@@ -1,0 +1,28 @@
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loader {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  place-self: center;
+  animation: 1s infinite linear spin;
+}
+
+.page__loader {
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+
+  background-color: white;
+  position: absolute;
+  opacity: 0.5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

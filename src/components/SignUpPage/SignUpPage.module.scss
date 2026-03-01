@@ -1,0 +1,78 @@
+@import '/src/styles/variables.scss';
+
+.entry {
+  row-gap: 5px;
+}
+
+.form {
+  background-color: $icy-blue;
+
+  width: 30vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: solid $slate-gray 1px;
+  padding: 20px;
+  border-radius: 20px;
+
+  &__inputContainer {
+    height: 75px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+  }
+
+  &__inputs {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: fit-content;
+    row-gap: 5px;
+  }
+
+  &__buttonsContainer {
+    display: flex;
+    width: 100%;
+
+    justify-content: space-evenly;
+  }
+
+  &__links {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__link {
+    transition: all 300ms;
+    font-weight: 300;
+    font-size: $smallest;
+    text-decoration: none;
+    color: #000000;
+
+    &:hover {
+      color: $snow-white;
+    }
+  }
+
+  &__label {
+    font-size: $medium;
+  }
+
+  &__rule {
+    font-size: $smallest;
+  }
+}
+
+.error {
+  bottom: 5px;
+  color: red;
+  font-size: $smallest;
+}
+
+.success {
+  color: green;
+  font-size: $smallest;
+  bottom: 5px;
+}

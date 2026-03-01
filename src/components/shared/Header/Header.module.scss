@@ -1,0 +1,23 @@
+@import '/src/styles/variables.scss';
+
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background-color: $icy-blue;
+
+  padding: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &__button {
+    background-color: $snow-white;
+    border-radius: 5px;
+    height: 50px;
+    width: 100px;
+  }
+}

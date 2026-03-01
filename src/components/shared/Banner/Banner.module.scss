@@ -1,0 +1,25 @@
+@import '/src/styles/variables.scss';
+
+.banner {
+  opacity: 0.8;
+  z-index: 1;
+  color: $snow-white;
+  position: absolute;
+  top: 2vh;
+
+  width: 300px;
+  height: 100px;
+  border-radius: 15px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &--success {
+    background-color: $green;
+  }
+
+  &--error {
+    background-color: $red;
+  }
+}

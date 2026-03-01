@@ -1,0 +1,29 @@
+.button {
+  transition: all 500ms;
+  transition-timing-function: ease;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: $snow-white;
+  border: solid $slate-gray 1px;
+  font-size: $medium;
+  font-weight: 400;
+
+  &:hover {
+    background-color: $slate-gray;
+    color: $snow-white;
+  }
+
+  &--wide {
+    border-radius: 15px;
+    width: 100px;
+    height: 30px;
+  }
+
+  &--square {
+    border-radius: 5px;
+    width: 30px;
+    aspect-ratio: 1 / 1;
+  }
+}
