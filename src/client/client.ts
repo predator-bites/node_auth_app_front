@@ -45,7 +45,7 @@ async function request<T>(
 
   const res = await fetch(BASE_URL + url, { ...finalOptions });
 
-  console.log(res);
+  console.log(BASE_URL + url);
 
   if (!res.ok) {
     const errors = await res.json();
