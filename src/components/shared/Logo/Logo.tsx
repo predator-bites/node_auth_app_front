@@ -6,11 +6,6 @@ export const Logo: React.FC = () => {
   const onClick = () => navigate('/');
 
   return (
-    <img
-      src="/public/images/logo.svg"
-      alt="logo"
-      className="logo"
-      onClick={onClick}
-    />
+    <img src="/images/logo.svg" alt="logo" className="logo" onClick={onClick} />
   );
 };
