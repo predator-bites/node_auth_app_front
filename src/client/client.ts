@@ -1,6 +1,6 @@
 import { ApiError } from '../utils/classes';
 
-const BASE_URL = 'https://node-auth-app-0d8r.onrender.com/';
+const BASE_URL = 'https://node-auth-app-0d8r.onrender.com';
 
 type Data = {
   name?: string;
