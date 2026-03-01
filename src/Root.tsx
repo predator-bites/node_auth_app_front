@@ -38,9 +38,9 @@ export const Root = () => {
       <Suspense fallback={<LoaderContainer />}>
         <Routes>
           <Route path="/" element={<App />}>
-            <Route index element={<ProfilePage />} />
+            <Route index element={<LoginPage />} />
             <Route path="/sign-up" element={<SignUpPage />} />
-            <Route path="/login" element={<LoginPage />} />
+            <Route path="/profile" element={<ProfilePage />} />
             <Route path="/login/reset" element={<ChangePasswordPage />} />
             <Route path="/email" element={<EmailPage />} />
             <Route

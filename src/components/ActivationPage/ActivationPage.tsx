@@ -32,13 +32,13 @@ const ActivationPage: React.FC = () => {
         dispatch(loginSlice.actions.set(true));
         setText('Account activated successfully');
         setStatus('success');
-        setTimeout(() => navigate('/'), 3000);
+        setTimeout(() => navigate('/profile'), 3000);
       })
       .catch((err) => {
         if (err instanceof ApiError) {
           const errMessage = err.errors.errors.at(0)?.message || '';
           setText(errMessage);
-          setTimeout(() => navigate('/login'), 3000);
+          setTimeout(() => navigate('/'), 3000);
         }
       });
   }, [activationToken, email, navigate, dispatch]);

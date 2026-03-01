@@ -22,7 +22,7 @@ export const Header: React.FC = () => {
       dispatch(loginSlice.actions.set(false));
     }
 
-    navigate('/login');
+    navigate('/');
   };
 
   return (

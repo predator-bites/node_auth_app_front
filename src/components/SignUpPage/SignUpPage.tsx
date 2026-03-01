@@ -32,7 +32,7 @@ const SignUpPage: React.FC = () => {
 
   useEffect(() => {
     client.checkAccess().then(() => {
-      navigate('/');
+      navigate('/profile');
     });
   }, [navigate]);
 

@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 
 export const Logo: React.FC = () => {
   const navigate = useNavigate();
-  const onClick = () => navigate('/');
+  const onClick = () => navigate('/profile');
 
   return (
     <img src="/images/logo.svg" alt="logo" className="logo" onClick={onClick} />

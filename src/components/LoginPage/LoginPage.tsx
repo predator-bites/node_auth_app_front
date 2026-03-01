@@ -25,7 +25,7 @@ const LoginPage: React.FC = () => {
 
   useEffect(() => {
     client.checkAccess().then(() => {
-      navigate('/');
+      navigate('/profile');
     });
   }, [navigate]);
   // #region functions
@@ -58,7 +58,7 @@ const LoginPage: React.FC = () => {
       const data = await client.login(email, password);
       dispatch(loginSlice.actions.set(true));
       localStorage.setItem('accessToken', data?.accessToken);
-      navigate('/');
+      navigate('/profile');
     } catch (err) {
       if (err instanceof ApiError) {
         console.log(err.errors);

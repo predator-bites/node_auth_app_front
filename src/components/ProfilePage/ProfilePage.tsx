@@ -72,7 +72,7 @@ const ProfilePage: React.FC = () => {
       })
       .catch(() => {
         dispatch(loginSlice.actions.set(false));
-        navigate('/login');
+        navigate('/');
       })
       .finally(() => setIsLoading(false));
   }, [navigate, dispatch]);
@@ -180,7 +180,7 @@ const ProfilePage: React.FC = () => {
       setName('');
       localStorage.setItem('accessToken', data.accessToken);
     } catch (_) {
-      navigate('/login');
+      navigate('/');
     } finally {
       setIsLoading(false);
     }
