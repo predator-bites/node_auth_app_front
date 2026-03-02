@@ -1,6 +1,6 @@
 import { ApiError } from '../utils/classes';
 
-const BASE_URL = 'https://node-auth-app-0d8r.onrender.com';
+const BASE_URL = 'https://node-auth-app-1.onrender.com';
 
 type Data = {
   name?: string;
@@ -44,8 +44,6 @@ async function request<T>(
   }
 
   const res = await fetch(BASE_URL + url, { ...finalOptions });
-
-  console.log(BASE_URL + url);
 
   if (!res.ok) {
     const errors = await res.json();
